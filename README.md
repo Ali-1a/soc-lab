@@ -31,8 +31,11 @@ I am working through the TryHackMe **SOC Level 1** path and practising alert tri
 | Windows Security Monitoring | [notes/windows-security-monitoring.md](notes/windows-security-monitoring.md) |
 | Cyber Threat Intelligence | [notes/cyber-threat-intel.md](notes/cyber-threat-intel.md) |
 | Threat intel enrichment (file/hash/IP/domain) | [notes/threat-intel-enrichment.md](notes/threat-intel-enrichment.md) |
+| Linux Security Monitoring | [notes/linux-security-monitoring.md](notes/linux-security-monitoring.md) |
+| Malware Concepts for SOC | [notes/malware-concepts.md](notes/malware-concepts.md) |
 | SPL vs KQL cheatsheet | [cheatsheets/siem-queries.md](cheatsheets/siem-queries.md) |
 | Wireshark & Snort cheatsheet | [cheatsheets/wireshark-snort.md](cheatsheets/wireshark-snort.md) |
+| Linux log analysis cheatsheet | [cheatsheets/linux-log-analysis.md](cheatsheets/linux-log-analysis.md) |
 
 ## Tools
 
@@ -53,6 +56,8 @@ I am working through the TryHackMe **SOC Level 1** path and practising alert tri
 - [x] Web Security Monitoring (log analysis, web shells, DDoS detection)
 - [x] Windows Security Monitoring (Event IDs, Sysmon, Windows threat detection)
 - [x] Threat Analysis Tools (CTI, VirusTotal, MalwareBazaar, sandbox & IP/domain enrichment)
+- [x] Linux Security Monitoring (auth.log, journalctl, SSH attacks, privesc & persistence)
+- [x] Malware Concepts for SOC (malware types, static vs dynamic analysis, living off the land)
 - [x] SOC Simulator: phishing scenario (passed, all true positives identified)
 - [x] LetsDefend: live alert triage (web attack false-positive investigation)
 
@@ -66,7 +71,7 @@ I am working through the TryHackMe **SOC Level 1** path and practising alert tri
 
 ## Skills
 
-`Wireshark` · `Splunk` · `Elastic Stack / Kibana` · `SPL` · `KQL` · `MITRE ATT&CK` · `Windows Event Logs / Sysmon` · `Web log analysis` · `Threat intelligence / CTI` · `VirusTotal / MalwareBazaar` · `Sandbox analysis` · `Python` · `Phishing analysis` · `Alert triage` · `Incident reporting`
+`Wireshark` · `Splunk` · `Elastic Stack / Kibana` · `SPL` · `KQL` · `MITRE ATT&CK` · `Windows Event Logs / Sysmon` · `Linux log analysis` · `Web log analysis` · `Threat intelligence / CTI` · `VirusTotal / MalwareBazaar` · `Sandbox analysis` · `Malware analysis` · `Python` · `Phishing analysis` · `Alert triage` · `Incident reporting`
 
 ## License
 

@@ -33,6 +33,7 @@ I am working through the TryHackMe **SOC Level 1** path and practising alert tri
 | Threat intel enrichment (file/hash/IP/domain) | [notes/threat-intel-enrichment.md](notes/threat-intel-enrichment.md) |
 | Linux Security Monitoring | [notes/linux-security-monitoring.md](notes/linux-security-monitoring.md) |
 | Malware Concepts for SOC | [notes/malware-concepts.md](notes/malware-concepts.md) |
+| SIEM alert triage & investigation | [notes/siem-triage.md](notes/siem-triage.md) |
 | SPL vs KQL cheatsheet | [cheatsheets/siem-queries.md](cheatsheets/siem-queries.md) |
 | Wireshark & Snort cheatsheet | [cheatsheets/wireshark-snort.md](cheatsheets/wireshark-snort.md) |
 | Linux log analysis cheatsheet | [cheatsheets/linux-log-analysis.md](cheatsheets/linux-log-analysis.md) |
@@ -58,6 +59,7 @@ I am working through the TryHackMe **SOC Level 1** path and practising alert tri
 - [x] Threat Analysis Tools (CTI, VirusTotal, MalwareBazaar, sandbox & IP/domain enrichment)
 - [x] Linux Security Monitoring (auth.log, journalctl, SSH attacks, privesc & persistence)
 - [x] Malware Concepts for SOC (malware types, static vs dynamic analysis, living off the land)
+- [x] SIEM Triage for SOC (alert triage, log correlation & incident timelines in Splunk/Elastic)
 - [x] SOC Simulator: phishing scenario (passed, all true positives identified)
 - [x] LetsDefend: live alert triage (web attack false-positive investigation)
 

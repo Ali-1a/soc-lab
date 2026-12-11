@@ -14,6 +14,12 @@ I am working through the TryHackMe **SOC Level 1** path and practising alert tri
 | [TCP handshake breakdown](task2-tcp-handshake.md) | Field-by-field breakdown of a TCP handshake from the same capture, and what the RST close says about the malware |
 | [Phishing: blocked vs allowed](incident-reports/phishing-blocked-vs-allowed.md) | Two phishing clicks with different outcomes, and why only one needed escalation |
 
+## Labs
+
+| Lab | Summary |
+|---|---|
+| **[Wazuh SIEM: server + Windows & Linux agents](https://github.com/Ali-1a/wazuh-siem-lab)** *(own repo)* | Deployed a full Wazuh 4.14 stack (indexer/manager/dashboard) and enrolled a Kali and a Windows 11 endpoint, then analyzed each one's alerts, vulnerabilities, MITRE ATT&CK activity and CIS hardening score from one dashboard — with the real install failures and how I fixed them |
+
 ## Notes
 
 | Topic | File |
@@ -73,7 +79,7 @@ I am working through the TryHackMe **SOC Level 1** path and practising alert tri
 
 ## Skills
 
-`Wireshark` · `Splunk` · `Elastic Stack / Kibana` · `SPL` · `KQL` · `MITRE ATT&CK` · `Windows Event Logs / Sysmon` · `Linux log analysis` · `Web log analysis` · `Threat intelligence / CTI` · `VirusTotal / MalwareBazaar` · `Sandbox analysis` · `Malware analysis` · `Python` · `Phishing analysis` · `Alert triage` · `Incident reporting`
+`Wazuh / SIEM deployment` · `Wireshark` · `Splunk` · `Elastic Stack / Kibana` · `SPL` · `KQL` · `MITRE ATT&CK` · `Windows Event Logs / Sysmon` · `Linux log analysis` · `Web log analysis` · `Threat intelligence / CTI` · `VirusTotal / MalwareBazaar` · `Sandbox analysis` · `Malware analysis` · `Python` · `Phishing analysis` · `Alert triage` · `Incident reporting`
 
 ## License
 
